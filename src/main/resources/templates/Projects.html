@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" />
+    <title>Projects</title>
+    <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+    <header>
+        <h1>My Projects</h1>
+        <nav>
+            <ul>
+                <li><a th:href="@{/}">Home</a></li>
+                <li><a th:href="@{/about}">About</a></li>
+                <li><a th:href="@{/education}">Education</a></li>
+                <li><a th:href="@{/projects}">Projects</a></li>
+                <li><a th:href="@{/contact}">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Featured Projects</h2>
+            <ul>
+                <li>
+                    <strong>Portfolio Website</strong> – A personal website built with Spring Boot and Thymeleaf to showcase my skills and projects.
+                </li>
+                <li>
+                    <strong>Task Management App</strong> – A full-stack web app to create, update, and track tasks using React and Spring Boot REST API.
+                </li>
+                <li>
+                    <strong>E-commerce Platform</strong> – Developed backend services and database schema for an online store using Java and Hibernate.
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Other Projects</h2>
+            <ul>
+                <li>Chat Application with WebSocket support</li>
+                <li>Blog CMS built with Spring MVC and MySQL</li>
+                <li>Weather Dashboard consuming third-party APIs</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 My Portfolio</p>
+    </footer>
+
+</body>
+</html>

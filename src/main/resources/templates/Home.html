@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome to My Portfolio</title>
+    <link rel="stylesheet" href="/css/style.css"> <!-- Optional CSS -->
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to My Portfolio</h1>
+        <nav>
+            <ul>
+                <li><a th:href="@{/}">Home</a></li>
+                <li><a th:href="@{/about}">About</a></li>
+                <li><a th:href="@{/education}">Education</a></li>
+                <li><a th:href="@{/projects}">Projects</a></li>
+                <li><a th:href="@{/contact}">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Greeting</h2>
+            <p th:text="${#messages.msg('greeting')}">Hello!</p>
+        </section>
+
+        <section>
+            <h2>Introduction</h2>
+            <p>This is the home page of my portfolio website, created with Spring Boot and Thymeleaf.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 My Portfolio</p>
+    </footer>
+
+</body>
+</html>

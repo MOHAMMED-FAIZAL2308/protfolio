@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>About Me</title>
+	<!-- ✅ Link CSS -->
+	  <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+    <header>
+        <h1>About Me</h1>
+        <nav>
+            <ul>
+                <li><a th:href="@{/}">Home</a></li>
+                <li><a th:href="@{/about}">About</a></li>
+                <li><a th:href="@{/education}">Education</a></li>
+                <li><a th:href="@{/projects}">Projects</a></li>
+                <li><a th:href="@{/contact}">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+	<!-- ✅ Load JS at bottom -->
+		  <script th:src="@{/js/script.js}"></script>
+
+    <main>
+        <section>
+            <h2>Who Am I?</h2>
+            <p>Hello! I'm a passionate software developer with a focus on building modern web applications using Spring Boot, Java, and other backend/frontend technologies.</p>
+        </section>
+
+        <section>
+            <h2>What I Do</h2>
+            <ul>
+                <li>Web application development</li>
+                <li>RESTful API design</li>
+                <li>Database modeling</li>
+                <li>Full-stack development</li>
+                <li>Project management and teamwork</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Goals</h2>
+            <p>My goal is to continuously learn and contribute to meaningful projects that make a real-world impact.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 My Portfolio</p>
+    </footer>
+	
+
+</body>
+</html>
